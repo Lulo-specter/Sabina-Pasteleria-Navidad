@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B2244">
+  <meta name="description" content="Catálogo de Navidad y Año Nuevo 2027 de Deli.Sabina / Sabina Pastelería.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; connect-src 'self'; font-src 'self'; form-action 'self'; frame-src 'none'; img-src 'self' data:; object-src 'none'; script-src 'self'; style-src 'self'; upgrade-insecure-requests">
+  <title>Navidad & Año Nuevo 2027 | Deli.Sabina</title>
+  <link rel="icon" href="img/sabina-isotipo.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css?v=2028">
+  <script src="js/config.js?v=2027" defer></script>
+  <script src="js/catalog.js?v=2032" defer></script>
+  <script src="js/main.js?v=2032" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="festive-banner" id="festive-banner" role="status"></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Deli.Sabina, inicio">
+      <img src="img/sabina-logo-horizontal.png" alt="Sabina Pastelería">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span aria-hidden="true">☰</span><span class="sr-only">Abrir menú</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="#catalogo">Ver lo que hay</a>
+      <a href="#pedido">Armar pedido</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-heading"><span id="hero-title"></span><br><em id="hero-title-emphasis"></em></h1>
+        <p class="hero-description" id="hero-description"></p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#catalogo">Ver lo que hay</a>
+          <a class="button button-outline" id="hero-whatsapp" href="https://wa.me/5493764622669">Pedir por WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/1.png" alt="Catálogo de Navidad de Deli.Sabina" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" id="catalog-eyebrow"></p>
+            <h2 id="catalog-title"></h2>
+          </div>
+          <p id="catalog-description"></p>
+        </div>
+        <div class="catalog-toolbar">
+          <div class="filter-list" id="catalog-filters" role="group" aria-label="Filtrar productos"></div>
+          <span id="catalog-count" aria-live="polite"></span>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="order-section" id="pedido" aria-labelledby="order-title">
+      <div class="section-wrap order-layout">
+        <div class="order-copy">
+          <p class="eyebrow" id="order-eyebrow"></p>
+          <h2 id="order-heading"><span id="order-title"></span><br><em id="order-title-emphasis"></em></h2>
+          <p id="order-description"></p>
+        </div>
+        <div class="cart-summary" id="cart-summary">
+          <h3>Tu pedido</h3>
+          <p class="cart-empty" id="cart-empty">Todavía no sumaste productos.</p>
+          <div id="cart-items"></div>
+          <div class="cart-total-row"><span>Total estimado</span><strong id="cart-total">$0</strong></div>
+          <label for="customer-name">Tu nombre</label>
+          <input id="customer-name" type="text" autocomplete="name" placeholder="¿Cómo te llamás?">
+          <label for="customer-note">Nota para coordinar</label>
+          <textarea id="customer-note" rows="3" placeholder="Ej.: retiro el 24 por la mañana"></textarea>
+          <a class="button button-whatsapp" id="whatsapp-order" href="#cart-summary" target="_blank" rel="noopener noreferrer" aria-disabled="true">Enviar pedido por WhatsApp</a>
+          <small>El total es estimado. Confirmamos disponibilidad y entrega por WhatsApp.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="section-wrap contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow" id="contact-eyebrow"></p>
+          <h2 id="contact-heading"><span id="contact-title"></span><br><em id="contact-title-emphasis"></em></h2>
+          <p id="contact-description"></p>
+          <div class="contact-links">
+            <a id="contact-whatsapp" href="https://wa.me/5493764622669" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong id="contact-phone">154-3764622669</strong></a>
+            <a id="contact-instagram" href="https://www.instagram.com/deli.sabina" target="_blank" rel="noopener noreferrer"><span>Instagram</span><strong>@deli.sabina</strong></a>
+          </div>
+        </div>
+        <img class="contact-image" src="img/6.png" alt="Medios de contacto de Deli.Sabina">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <p>Deli.Sabina / Sabina Pastelería</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+  <noscript><p class="noscript-message">Para ver el catálogo y armar el pedido necesitás habilitar JavaScript.</p></noscript>
+</body>
+</html>

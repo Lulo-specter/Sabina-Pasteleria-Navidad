@@ -1,0 +1,25 @@
+// Datos editables de la landing de Navidad y Año Nuevo 2027.
+window.SABINA_CONFIG = {
+  whatsappNumber: '5493764622669',
+  instagram: 'https://www.instagram.com/deli.sabina',
+  location: 'Posadas, Misiones',
+  festiveBanner: 'Pedidos para las fiestas · Coordinamos entrega o retiro por WhatsApp',
+  contactMessage: 'Hola, Sabina. Quería consultar por el catálogo de Navidad y Año Nuevo 2027.',
+  text: {
+    heroEyebrow: 'Deli.Sabina / Sabina Pastelería',
+    heroTitle: 'Navidad &',
+    heroTitleEmphasis: 'Año Nuevo 2027',
+    heroDescription: 'Pan dulce, budines y galletitas hechas en casa, sin apuros. Para compartir en la mesa o regalar.',
+    catalogEyebrow: 'Hecho en casa, sin apuros',
+    catalogTitle: 'Lo rico para estas fiestas',
+    catalogDescription: 'Elegí lo que te guste, sumá cantidades al pedido y después coordinamos por WhatsApp.',
+    orderEyebrow: 'Armá tu pedido',
+    orderTitle: 'Escribinos y',
+    orderTitleEmphasis: 'coordinamos.',
+    orderDescription: 'El total es estimado. Después confirmamos disponibilidad, entrega o retiro por WhatsApp.',
+    contactEyebrow: 'Estamos para leerte',
+    contactTitle: '¡Feliz Navidad y',
+    contactTitleEmphasis: 'Próspero Año Nuevo!',
+    contactDescription: 'Escribinos por WhatsApp o encontranos en Instagram.',
+  },
+};

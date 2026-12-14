@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Solicitud de no rastrear el contenido con fines de entrenamiento.
+# Estas reglas son voluntarias y no impiden el acceso a un sitio público.
+User-agent: GPTBot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+User-agent: Google-Extended
+Disallow: /
+User-agent: CCBot
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Applebot-Extended
+Disallow: /
